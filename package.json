@@ -1,8 +1,8 @@
 {
 	"name": "rose-pine-moon-plus",
 	"displayName": "Rosé Pine Moon Plus",
-	"description": "Rosé Pine Moon with carefully differentiated C# keywords, operators, and built-in types.",
-	"version": "1.1.1",
+	"description": "Rosé Pine Moon with refined syntax colors for C#, Go, JavaScript, TypeScript, Rust, F#, and Elixir.",
+	"version": "1.2.0",
 	"publisher": "daniel",
 	"repository": {
 		"type": "git",

@@ -635,7 +635,7 @@
 		{
 			"scope": ["storage.type"],
 			"settings": {
-				"foreground": "#3e8fb0"
+				"foreground": "#9ccfd8"
 			}
 		},
 		{
@@ -700,25 +700,7 @@
 			}
 		},
 		{
-			"scope": [
-				"keyword.operator.arithmetic",
-				"keyword.operator.assignment",
-				"keyword.operator.bitwise",
-				"keyword.operator.comparison",
-				"keyword.operator.logical",
-				"keyword.operator.null-coalescing",
-				"keyword.operator.null-conditional",
-				"keyword.operator.relational",
-				"keyword.operator.arrow",
-				"keyword.operator.decrement",
-				"keyword.operator.increment",
-				"keyword.operator.range",
-				"keyword.operator.assignment.compound",
-				"keyword.operator.assignment.compound.bitwise",
-				"keyword.operator.bitwise.shift",
-				"keyword.operator.conditional.question-mark",
-				"keyword.operator.conditional.colon"
-			],
+			"scope": ["keyword.operator"],
 			"settings": {
 				"foreground": "#ff5370"
 			}
