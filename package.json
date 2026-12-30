@@ -11,7 +11,7 @@
 	"icon": "assets/icon.png",
 	"license": "MIT",
 	"author": {
-		"name": "Rosé Pine"
+		"name": "shinovi9"
 	},
 	"engines": {
 		"vscode": "^1.80.0"
