@@ -1,0 +1,7 @@
+.git/**
+.gitignore
+.vscode/**
+tests/**
+*.vsix
+bun.lock
+bun.lockb
